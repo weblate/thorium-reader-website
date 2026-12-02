@@ -2,7 +2,7 @@
     "site": {
         "title": "Thorium Reader",
         "name": "Thorium Reader",
-        "description": "Mere end bare en læse-app – et nyt hjem til alle dine e-bøger, lydbøger, tegneserier og manga."
+        "description": "Mere end bare et læseprogram. Et nyt hjem til alle dine e-bøger, lydbøger, tegneserier og manga."
     },
     "nav": {
         "download": "Download",
@@ -133,56 +133,56 @@
     },
     "platform": {
         "names": {
-            "desktop": "Desktop PC",
+            "desktop": "Computer",
             "ios": "iOS"
         }
     },
     "legals": {
-        "platformTitle": "{{platform}} juridiske dokumenter"
+        "platformTitle": "Vilkår for brug"
     },
     "release-notes": {
         "title": "Udgivelsesnoter",
-        "see-all": "Se alt"
+        "see-all": "Se alle"
     },
     "add": {
         "catalog": {
             "title": "Tilføj et Katalog til Thorium Reader",
             "body": [
-                "Du forsøger at tilføje {{catalogName}} til Thorium Reader.",
-                "Hvis du allerede har installeret Thorium Reader på din enhed, skal du klikke på {{thisLink}} for at prøve igen.",
-                "Har du endnu ikke installeret Thorium Reader? Følg vejledningen på denne side."
+                "Du prøver at tilføje {{catalogName}} til Thorium Reader.",
+                "Hvis du allerede har installeret Thorium Reader, så tryk på {{thisLink}} for at prøve igen.",
+                "Har du ikke installeret Thorium Reader? Følg vejledningen på denne side."
             ],
             "thisLink": "dette link",
             "fallbackName": "dette katalog",
-            "invalidBody": "Dette link mangler de nødvendige oplysninger, der skal bruges til at tilføje et katalog til Thorium Reader. Gå venligst tilbage til den app eller hjemmeside, du kom fra, og prøv igen."
+            "invalidBody": "Dette link mangler informationer for at bogen eller kataloget kan tilføjes til Thorium Reader. Gå venligst til programmet eller hjemmesiden du kom fra og prøv igen."
         },
         "publication": {
-            "title": "Tilføj bog til Thorium Reader",
+            "title": "Tilføj publikation til Thorium Reader",
             "body": [
-                "Du forsøger at tilføje {{publicationTitle}} til Thorium Reader.",
-                "Hvis du allerede har installeret Thorium Reader på din enhed, skal du klikke på {{thisLink}} for at prøve igen.",
-                "Har du ikke installeret Thorium Reader endnu? Følg instruktionerne på denne side."
+                "Du prøver at tilføje {{publicationTitle}} til Thorium Reader.",
+                "Hvis du allerede har installeret Thorium Reader på din enhed, så tryk på {{thisLink}} for at prøve igen.",
+                "Har du ikke allerede installeret Thorium Reader? Følg vejledningen på denne side."
             ],
             "thisLink": "dette link",
-            "fallbackName": "denne bog",
-            "invalidBody": "Dette link mangler de oplysninger, der skal bruges til at tilføje en publikation til Thorium Reader. Gå venligst tilbage til den app eller hjemmeside, du kom fra, og prøv igen."
+            "fallbackName": "denne publikation",
+            "invalidBody": "Dette link mangler information for at publikationen kan tilføjes til Thorium Reader. Gå venligst til det program eller den hjemmeside du kom fra og prøv igen."
         }
     },
     "badge": {
         "index": {
-            "title": "Badge-generator",
+            "title": "Mærke generator",
             "catalog": {
-                "title": "Katalog-badge",
-                "subtitle": "Opret et \"Tilføj til Thorium Reader\" badge til din katalogside."
+                "title": "Katalog mærke",
+                "subtitle": "Lav \"Tilføjet til Thorium Reader\" mærket til din katalog side."
             },
             "publication": {
-                "title": "Bog-badge",
-                "subtitle": "Opret et \"Tilføj til Thorium Reader\" badge for din bog."
+                "title": "Publikationsmærke",
+                "subtitle": "Lav et \"Tilføj til Thorium Reader\" mærke til en publikation."
             }
         },
         "catalog": {
             "header": {
-                "title": "Katalog-badge generator",
+                "title": "Katalog mærke generator",
                 "subtitle": "Opret et \"Tilføj til Thorium Reader\" badge til din katalogside."
             },
             "form": {
