@@ -1,7 +1,8 @@
 {
     "site": {
         "title": "Thorium Reader",
-        "name": "Thorium Reader"
+        "name": "Thorium Reader",
+        "description": "Más que una app de lectura: un nuevo hogar para todos tus libros digitales, audiolibros, cómics y mangas."
     },
     "nav": {
         "download": "Descargar",
