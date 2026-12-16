@@ -1,7 +1,8 @@
 {
     "site": {
         "title": "Thorium Reader",
-        "name": "Thorium Reader"
+        "name": "Thorium Reader",
+        "description": "Plus qu'une application de lecture, un nouveau foyer pour tous vos livres numériques, livres audio, bandes dessinées et mangas."
     },
     "nav": {
         "download": "Télécharger",
@@ -30,7 +31,8 @@
     "footer": {
         "legal": "Mentions légales",
         "accessibility": "Accessibilité",
-        "guides": "Guide du développeur"
+        "guides": "Guide du développeur",
+        "badge": "Générateur de badges"
     },
     "home": {
         "hero": {
